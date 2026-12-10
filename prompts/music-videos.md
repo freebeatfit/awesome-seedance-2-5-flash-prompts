@@ -7,7 +7,7 @@
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-cymbal-water-flash&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-cymbal-water-flash.jpg" width="260" alt="Slow-motion wet brass cymbal splash frozen by direct flash" title="Slow-motion wet brass cymbal splash frozen by direct flash"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video/examples) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-cymbal-water-flash&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-cymbal-water-flash&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ Extreme close-up at night: a drumstick strikes a brass cymbal covered in a thin 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fb-dance.jpg" width="260" alt="Street dancer locks onto every beat on a golden-hour court" title="Street dancer locks onto every beat on a golden-hour court"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ Full-body shot of a male street dancer in a cream varsity jacket, baggy olive ca
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-music-performance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fb-music-performance.jpg" width="260" alt="Studio vocalist sings one heartfelt line in 21:9" title="Studio vocalist sings one heartfelt line in 21:9"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

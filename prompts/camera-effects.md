@@ -312,7 +312,7 @@ PHOTOREAL CINEMATIC ACTION。総尺15秒、アスペクト比1:1。夜の大都�
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-extend&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-balloon-valley-extend.jpg" width="260" alt="Hot-air balloon climb extended into a wide valley reveal" title="Hot-air balloon climb extended into a wide valley reveal"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -328,7 +328,7 @@ Continue @Video1 from its final moment. The balloon keeps climbing above the roc
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-orbit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-balloon-valley-orbit.jpg" width="260" alt="Camera orbits hot-air balloon basket over rock valley" title="Camera orbits hot-air balloon basket over rock valley"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -344,7 +344,7 @@ High above the valley of rock chimneys, the balloon drifts slowly to the right o
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-jacket-colorway-edit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-jacket-colorway-edit.jpg" width="260" alt="Rain jacket colorway edited from cobalt to mustard yellow" title="Rain jacket colorway edited from cobalt to mustard yellow"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-jacket-colorway-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-jacket-colorway-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -360,7 +360,7 @@ In @Video1, change the jacket and its pouch to the mustard yellow colourway show
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-timelapse&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-lighthouse-storm-timelapse.jpg" width="260" alt="Coastal lighthouse afternoon-to-storm time-lapse" title="Coastal lighthouse afternoon-to-storm time-lapse"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/image-to-video/examples) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-timelapse&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-timelapse&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -376,7 +376,7 @@ A time-lapse: the calm afternoon darkens, clouds race in, the sea rises and the 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-vertical&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-lighthouse-storm-vertical.jpg" width="260" alt="Vertical lighthouse stairwell climb in a storm" title="Vertical lighthouse stairwell climb in a storm"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-vertical&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-vertical&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -392,7 +392,7 @@ Night, a storm on a rocky headland, framed for a vertical screen. The iron spira
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-patio-chair-dusk-edit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-patio-chair-dusk-edit.jpg" width="260" alt="Midday patio chair video relit to early dusk with string lights" title="Midday patio chair video relit to early dusk with string lights"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-patio-chair-dusk-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-patio-chair-dusk-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -408,7 +408,7 @@ Change the time of day in @Video1 to early dusk, with a deep blue sky and warm s
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-motion-ref&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-rainy-pavement-motion-ref.jpg" width="260" alt="Rainy pavement jacket demo rebuilt from motion reference" title="Rainy pavement jacket demo rebuilt from motion reference"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-motion-ref&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-motion-ref&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -424,7 +424,7 @@ Follow the camera path and pacing of @Video1 beat for beat on the same rainy cit
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-tracking-walk&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-corridor-tracking-walk.jpg" width="260" alt="Backward tracking shot of burgundy coat walk down corridor" title="Backward tracking shot of burgundy coat walk down corridor"></a>
 
-[@SirayAI](https://dev.to/sirayb96080876b90914/seedance-25-flash-ref2v-spicy-one-look-three-clips-2h9h) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-tracking-walk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-tracking-walk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

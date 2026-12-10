@@ -7,7 +7,7 @@
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-canal-barge-portrait&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/chargen-canal-barge-portrait.jpg" width="260" alt="Painted portrait animated on a misty canal barge" title="Painted portrait animated on a misty canal barge"></a>
 
-[@CharGen](https://char-gen.com/models/video/seedance-2-5-flash/prompt-guide) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-canal-barge-portrait&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+CharGen · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-canal-barge-portrait&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ She shifts her weight on the barge pole and turns her head to look down the cana
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-stone-giant-town&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/chargen-stone-giant-town.jpg" width="260" alt="Toll town built along the ribs of a fallen stone giant" title="Toll town built along the ribs of a fallen stone giant"></a>
 
-[@CharGen](https://char-gen.com/models/video/seedance-2-5-flash/prompt-guide) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-stone-giant-town&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+CharGen · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-stone-giant-town&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ Wide establishing shot of a toll town built along the back of a fallen stone gia
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-alley-sneaker-sprint&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-alley-sneaker-sprint.jpg" width="260" alt="Runner sprints through lantern-lit alley in reference sneakers" title="Runner sprints through lantern-lit alley in reference sneakers"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/reference-to-video/examples) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-alley-sneaker-sprint&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-alley-sneaker-sprint&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ Wide establishing shot of a toll town built along the back of a fallen stone gia
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-anime&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fb-anime.jpg" width="260" alt="Hand-drawn anime girl coasts downhill overlooking a harbor" title="Hand-drawn anime girl coasts downhill overlooking a harbor"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-anime&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-anime&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass
 from html import escape
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 
 try:
     from .sync import CATEGORIES, ROOT, read_local, write_if_changed
@@ -16,14 +16,8 @@ REPO = "https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts"
 SISTER_SEEDANCE = "https://github.com/freebeatfit/awesome-seedance-2-prompts"
 SISTER_HAPPYWAN = "https://github.com/freebeatfit/awesome-happywan-prompts"
 README_LIMIT = 512_000
-PUBLIC_LISTS = {
-    "fal": "https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash",
-    "aivs.tv": "https://aivs.tv/models/seedance-2.5-flash/",
-    "Evolink": "https://github.com/Evolink-AI/awesome-seedance-2.5-flash-prompts",
-    "Siray AI": "https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/",
-    "CharGen": "https://char-gen.com/models/video/seedance-2-5-flash/prompt-guide",
-    "PoYo": "https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts",
-}
+X_HOSTS = frozenset({"x.com", "twitter.com", "www.x.com", "www.twitter.com"})
+PUBLIC_LISTS = ("fal", "aivs.tv", "Evolink", "Siray AI", "CharGen", "PoYo")
 
 
 @dataclass(frozen=True)
@@ -57,9 +51,10 @@ LABELS = {
         "{prompts} prompts from {creators} creators, updated daily",
         "Make one now",
         "Seedance 2.5 Flash by ByteDance (the faster, cheaper member of Seedance 2.5) generates "
-        "**480p and 720p videos from 4 to 30 seconds** with **optional native sound** across "
+        "**480p and 720p videos from 4 to 30 seconds** with **native sound** across "
         "text-to-video, image-to-video, first/last frame, multi-reference (**up to 20 references**: "
-        "10 images, 5 videos, and 5 audio clips), and video edit in 21:9, 16:9, 4:3, 1:1, 3:4, and 9:16.",
+        "10 images, 5 videos, and 5 audio clips), and video edit in 21:9, 16:9, 4:3, 1:1, 3:4, and 9:16. "
+        "On Freebeat an 8-second 720p clip is ready in about 2 minutes.",
         f"Sister lists: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copy a prompt vs. one click on Freebeat",
@@ -85,9 +80,10 @@ LABELS = {
         "{prompts} prompts de {creators} criadores, com atualização diária",
         "Crie um vídeo agora",
         "O Seedance 2.5 Flash da ByteDance (o membro mais rápido e acessível da família Seedance 2.5) gera "
-        "**vídeos em 480p e 720p de 4 a 30 segundos** com **som nativo opcional** em texto para vídeo, "
+        "**vídeos em 480p e 720p de 4 a 30 segundos** com **som nativo** em texto para vídeo, "
         "imagem para vídeo, primeiro/último quadro, múltiplas referências (**até 20 referências**: "
-        "10 imagens, 5 vídeos e 5 áudios) e edição de vídeo em 21:9, 16:9, 4:3, 1:1, 3:4 e 9:16.",
+        "10 imagens, 5 vídeos e 5 áudios) e edição de vídeo em 21:9, 16:9, 4:3, 1:1, 3:4 e 9:16. "
+        "No Freebeat, um clipe de 8 segundos em 720p fica pronto em cerca de 2 minutos.",
         f"Listas irmãs: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copiar um prompt ou abrir com um clique no Freebeat",
@@ -113,9 +109,10 @@ LABELS = {
         "{prompts} prompts de {creators} creadores, con actualizaciones diarias",
         "Crea un vídeo ahora",
         "Seedance 2.5 Flash de ByteDance (la versión más rápida y económica de Seedance 2.5) genera "
-        "**vídeos en 480p y 720p de 4 a 30 segundos** con **sonido nativo opcional** en texto a vídeo, "
+        "**vídeos en 480p y 720p de 4 a 30 segundos** con **sonido nativo** en texto a vídeo, "
         "imagen a vídeo, primer/último fotograma, múltiples referencias (**hasta 20 referencias**: "
-        "10 imágenes, 5 vídeos y 5 audios) y edición de vídeo en 21:9, 16:9, 4:3, 1:1, 3:4 y 9:16.",
+        "10 imágenes, 5 vídeos y 5 audios) y edición de vídeo en 21:9, 16:9, 4:3, 1:1, 3:4 y 9:16. "
+        "En Freebeat, un clip de 8 segundos en 720p está listo en unos 2 minutos.",
         f"Listas hermanas: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copiar un prompt o abrirlo en Freebeat con un clic",
@@ -141,9 +138,10 @@ LABELS = {
         "{creators} 人のクリエイターによる {prompts} 件のプロンプトを毎日更新",
         "今すぐ動画を作る",
         "ByteDance の Seedance 2.5 Flash（Seedance 2.5 の高速・低コスト版）は、"
-        "**4〜30 秒の 480p / 720p 動画**を**ネイティブ音声（オン・オフ選択可）**で生成でき、"
+        "**4〜30 秒の 480p / 720p 動画**を**ネイティブ音声付き**で生成でき、"
         "テキストから動画、画像から動画、先頭・末尾フレーム指定、マルチ参照（**最大 20 件**："
-        "画像 10・動画 5・音声 5）、動画編集に対応します（画面比率 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16）。",
+        "画像 10・動画 5・音声 5）、動画編集に対応します（画面比率 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16）。"
+        "Freebeat なら、8 秒の 720p クリップが約 2 分で仕上がります。",
         f"姉妹リスト：[Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "プロンプトをコピーするか、Freebeat でワンクリック",
@@ -169,9 +167,10 @@ LABELS = {
         "크리에이터 {creators}명의 프롬프트 {prompts}개, 매일 업데이트",
         "지금 영상 만들기",
         "ByteDance의 Seedance 2.5 Flash(더 빠르고 저렴한 Seedance 2.5 모델)는 "
-        "**4~30초 분량의 480p 및 720p 영상**을 **선택형 네이티브 사운드**와 함께 생성하며, "
+        "**4~30초 분량의 480p 및 720p 영상**을 **네이티브 사운드**와 함께 생성하며, "
         "텍스트-투-비디오, 이미지-투-비디오, 시작/끝 프레임, 멀티 참조(**최대 20개**: "
-        "이미지 10, 영상 5, 오디오 5), 영상 편집과 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 비율을 지원합니다.",
+        "이미지 10, 영상 5, 오디오 5), 영상 편집과 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 비율을 지원합니다. "
+        "Freebeat에서는 8초짜리 720p 클립이 약 2분 만에 완성됩니다.",
         f"자매 목록: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "프롬프트 복사 또는 Freebeat에서 원클릭",
@@ -197,9 +196,10 @@ LABELS = {
         "{prompts} Prompts von {creators} Kreativen, täglich aktualisiert",
         "Jetzt ein Video erstellen",
         "Seedance 2.5 Flash von ByteDance (die schnellere, günstigere Variante von Seedance 2.5) erstellt "
-        "**480p- und 720p-Videos von 4 bis 30 Sekunden** mit **optionalem nativem Ton** für Text-zu-Video, "
+        "**480p- und 720p-Videos von 4 bis 30 Sekunden** mit **nativem Ton** für Text-zu-Video, "
         "Bild-zu-Video, Start-/Endframe, Multi-Referenz (**bis zu 20 Referenzen**: "
-        "10 Bilder, 5 Videos und 5 Audios) und Videobearbeitung in 21:9, 16:9, 4:3, 1:1, 3:4 und 9:16.",
+        "10 Bilder, 5 Videos und 5 Audios) und Videobearbeitung in 21:9, 16:9, 4:3, 1:1, 3:4 und 9:16. "
+        "In Freebeat ist ein 8-Sekunden-Clip in 720p in etwa 2 Minuten fertig.",
         f"Schwesterlisten: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Prompt kopieren oder mit einem Klick in Freebeat öffnen",
@@ -225,9 +225,10 @@ LABELS = {
         "{prompts} prompts de {creators} créateurs, avec une mise à jour quotidienne",
         "Créez une vidéo maintenant",
         "Seedance 2.5 Flash de ByteDance (la version plus rapide et plus économique de Seedance 2.5) génère des "
-        "**vidéos 480p et 720p de 4 à 30 secondes** avec **son natif en option**, en texte-vers-vidéo, "
+        "**vidéos 480p et 720p de 4 à 30 secondes** avec **son natif**, en texte-vers-vidéo, "
         "image-vers-vidéo, image de début/fin, multi-référence (**jusqu’à 20 références** : "
-        "10 images, 5 vidéos et 5 audios) et édition vidéo aux formats 21:9, 16:9, 4:3, 1:1, 3:4 et 9:16.",
+        "10 images, 5 vidéos et 5 audios) et édition vidéo aux formats 21:9, 16:9, 4:3, 1:1, 3:4 et 9:16. "
+        "Sur Freebeat, un clip 720p de 8 secondes est prêt en environ 2 minutes.",
         f"Listes sœurs : [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copier un prompt ou l’ouvrir en un clic dans Freebeat",
@@ -253,9 +254,10 @@ LABELS = {
         "收录 {creators} 位创作者的 {prompts} 条提示词，每日更新",
         "现在就做一支视频",
         "字节跳动的 Seedance 2.5 Flash（Seedance 2.5 系列中更快、更省成本的版本）支持生成"
-        "**4–30 秒、480p 与 720p 分辨率视频**并**可选原生声音**，覆盖文生视频、图生视频、首尾帧、"
+        "**4–30 秒、480p 与 720p 分辨率视频**并自带**原生声音**，覆盖文生视频、图生视频、首尾帧、"
         "多参考（**最多 20 份参考素材**：10 张图片、5 段视频、5 段音频）与视频编辑，"
-        "支持 21:9、16:9、4:3、1:1、3:4 与 9:16 画面比例。",
+        "支持 21:9、16:9、4:3、1:1、3:4 与 9:16 画面比例。"
+        "在 Freebeat 上，一条 8 秒 720p 视频大约 2 分钟即可生成。",
         f"姐妹仓库：[Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "复制提示词，还是一键打开 Freebeat",
@@ -318,6 +320,15 @@ def rank(entry):
     return -entry.get("likes", 0), entry["id"]
 
 
+def format_credit(entry):
+    creator = entry["creator"]
+    post_url = entry.get("post_url") or ""
+    parts = urlsplit(post_url)
+    if parts.scheme == "https" and (parts.hostname or "").lower() in X_HOSTS:
+        return f"[@{creator}]({post_url})"
+    return creator
+
+
 def render_entry(entry, labels, compact, prefix=""):
     entry_id = entry["id"]
     text = entry["prompt"]
@@ -327,7 +338,7 @@ def render_entry(entry, labels, compact, prefix=""):
         "",
         image_link(entry, 260, prefix),
         "",
-        f"[@{entry['creator']}]({entry['post_url']}) · **[{labels.try_it} →]({freebeat_url(entry_id)})**",
+        f"{format_credit(entry)} · **[{labels.try_it} →]({freebeat_url(entry_id)})**",
         "",
         "<details>",
         f"<summary>{labels.prompt}</summary>",
@@ -372,7 +383,7 @@ def render_readme(language, grouped, compact):
         if group:
             lines += [f'<a id="{key}"></a>', f"## {names[key]}", ""]
             lines.extend(render_entry(entry, labels, compact) for entry in group)
-    sources = " · ".join(f"[{name}]({url})" for name, url in PUBLIC_LISTS.items())
+    sources = " · ".join(PUBLIC_LISTS)
     lines += [
         '<a id="install-as-a-skill"></a>', f"## {labels.skill}", "",
         f"{labels.skill_text} [SKILL.md](SKILL.md)", "",

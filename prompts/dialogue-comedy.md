@@ -7,7 +7,7 @@
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-ferry-deck-jacket&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-ferry-deck-jacket.jpg" width="260" alt="Ferry deck jacket demo with spoken Glaswegian line" title="Ferry deck jacket demo with spoken Glaswegian line"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-ferry-deck-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-ferry-deck-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ A vertical phone video on the open deck of a ferry crossing grey, choppy water. 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hotel-suitcase-selfie&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-hotel-suitcase-selfie.jpg" width="260" alt="Carry-on suitcase packed on camera with spoken dialogue" title="Carry-on suitcase packed on camera with spoken dialogue"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hotel-suitcase-selfie&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hotel-suitcase-selfie&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ A vertical selfie-style phone video in a bright hotel room with white bedding an
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dialogue&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fb-dialogue.jpg" width="260" alt="Two travelers talk in a sunlit coastal train compartment" title="Two travelers talk in a sunlit coastal train compartment"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dialogue&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dialogue&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

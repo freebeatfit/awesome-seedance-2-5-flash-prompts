@@ -287,6 +287,32 @@ class SyncTests(unittest.TestCase):
             for aspect, copy, click in labels.rows:
                 self.assertIn(f"| **{aspect}** | {copy} | {click} |", page)
 
+    def test_platform_credits_and_sources_render_as_plain_text_while_x_creators_keep_links(self):
+        _, x_entry = sync.choose_entry("42", [candidate()], verified(), {}, "2026-12-10")
+        platform_entry = {
+            "id": "fal-test-clip", "title": "Official Test Clip", "category": "short-films",
+            "mode": "t2v", "duration": 8, "aspect_ratio": "16:9", "language": "en",
+            "prompt": PROMPT, "creator": "fal", "post_url": "https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash",
+            "thumbnail": "previews/fal-test-clip.jpg", "video_url": "https://example.com/clip.mp4",
+            "date_added": "2026-12-10", "likes": 0,
+        }
+        pages = build_readme.render_all([x_entry, platform_entry])
+        readme = pages[Path("README.md")]
+        category_page = pages[Path("prompts/short-films.md")]
+        self.assertIn("[@Singer](https://x.com/Singer/status/42) ·", readme)
+        self.assertIn("\nfal · **[Try on Freebeat →]", readme)
+        self.assertIn("\nfal · **[Try on Freebeat →]", category_page)
+        self.assertNotIn("fal.ai", readme)
+        self.assertNotIn("fal.ai", category_page)
+        self.assertNotIn("siray.ai", readme)
+        self.assertNotIn("char-gen.com", readme)
+        self.assertNotIn("PoyoAPI", readme)
+        self.assertNotIn("Evolink-AI", readme)
+        self.assertIn("fal · aivs.tv · Evolink · Siray AI · CharGen · PoYo", readme)
+        self.assertIn("with **native sound**", readme)
+        self.assertNotIn("optional native sound", readme)
+        self.assertIn("On Freebeat an 8-second 720p clip is ready in about 2 minutes.", readme)
+
 
 if __name__ == "__main__":
     unittest.main()

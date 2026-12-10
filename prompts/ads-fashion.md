@@ -7,7 +7,7 @@
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-earbuds-motion-reveal&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-earbuds-motion-reveal.jpg" width="260" alt="Earbuds case reveal driven by a hand-motion reference video" title="Earbuds case reveal driven by a hand-motion reference video"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-earbuds-motion-reveal&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-earbuds-motion-reveal&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ Follow the hand movements and camera angle of @Video1 at the same pace, leaving 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-four-bottles-shelf&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-four-bottles-shelf.jpg" width="260" alt="Four steel bottle colorways placed on an oak shelf" title="Four steel bottle colorways placed on an oak shelf"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-four-bottles-shelf&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-four-bottles-shelf&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ A hand places the bottle from @Image1 on the left end of the oak shelf from @Ima
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hot-sauce-turntable&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-hot-sauce-turntable.jpg" width="260" alt="Smoked habanero bottle full revolution on slate" title="Smoked habanero bottle full revolution on slate"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hot-sauce-turntable&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hot-sauce-turntable&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ A hand places the bottle from @Image1 on the left end of the oak shelf from @Ima
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-mechanical-keyboard-spot&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-mechanical-keyboard-spot.jpg" width="260" alt="15-second wireless mechanical keyboard spot cut on timestamps" title="15-second wireless mechanical keyboard spot cut on timestamps"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-mechanical-keyboard-spot&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-mechanical-keyboard-spot&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ A 15-second product spot for a compact wireless mechanical keyboard with a brush
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-jacket&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-rainy-pavement-jacket.jpg" width="260" alt="Packable cobalt rain jacket shaken open in a downpour" title="Packable cobalt rain jacket shaken open in a downpour"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -87,7 +87,7 @@ A vertical phone video on a city pavement as a sudden downpour starts. A woman i
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-sneaker-paint-swirl&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-sneaker-paint-swirl.jpg" width="260" alt="Sneaker levitates through yellow paint ribbons in slow motion" title="Sneaker levitates through yellow paint ribbons in slow motion"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/image-to-video/examples) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-sneaker-paint-swirl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-sneaker-paint-swirl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -103,7 +103,7 @@ The sneaker lifts off the plinth and rotates a full turn in the air while ribbon
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-taco-truck-pour&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-taco-truck-pour.jpg" width="260" alt="Hot sauce bottle pour at a night taco truck" title="Hot sauce bottle pour at a night taco truck"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-taco-truck-pour&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-taco-truck-pour&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -119,7 +119,7 @@ A taco truck serving window on a busy street at night, strings of bare bulbs ove
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-product-ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fb-product-ad.jpg" width="260" alt="Macro espresso pull into a double-walled glass cup" title="Macro espresso pull into a double-walled glass cup"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -135,7 +135,7 @@ Commercial studio macro shot on a minimalist brushed-slate plinth under warm ove
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-salt-flat-mug&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-salt-flat-mug.jpg" width="260" alt="Reference mug placed on a wooden stool across a salt flat" title="Reference mug placed on a wooden stool across a salt flat"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-salt-flat-mug&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-salt-flat-mug&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -151,7 +151,7 @@ Use image 1 as the location and image 2 as the product. A slow dolly shot across
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-steaming-mug-orbit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-steaming-mug-orbit.jpg" width="260" alt="Steaming ceramic mug animated with slow morning orbit" title="Steaming ceramic mug animated with slow morning orbit"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-steaming-mug-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-steaming-mug-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

@@ -72,7 +72,7 @@ Character B (@ imagine 2) combat system and visual vibe refer to @ imagine 7 (on
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-white-horse-water&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-white-horse-water.jpg" width="260" alt="White horse galloping through black water under hard flash" title="White horse galloping through black water under hard flash"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video/examples) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-white-horse-water&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-white-horse-water&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -88,7 +88,7 @@ Night. A white horse gallops straight toward the camera through ankle-deep black
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-red-car-rain&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/poyo-red-car-rain.jpg" width="260" alt="Red sports car carving a winding mountain road in rain" title="Red sports car carving a winding mountain road in rain"></a>
 
-[@PoyoAPI](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts#07-red-car-mountain-rain) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-red-car-rain&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+PoyoAPI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-red-car-rain&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

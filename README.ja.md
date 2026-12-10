@@ -10,7 +10,7 @@
 
 **[▶ 今すぐ動画を作る →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
-ByteDance の Seedance 2.5 Flash（Seedance 2.5 の高速・低コスト版）は、**4〜30 秒の 480p / 720p 動画**を**ネイティブ音声（オン・オフ選択可）**で生成でき、テキストから動画、画像から動画、先頭・末尾フレーム指定、マルチ参照（**最大 20 件**：画像 10・動画 5・音声 5）、動画編集に対応します（画面比率 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16）。
+ByteDance の Seedance 2.5 Flash（Seedance 2.5 の高速・低コスト版）は、**4〜30 秒の 480p / 720p 動画**を**ネイティブ音声付き**で生成でき、テキストから動画、画像から動画、先頭・末尾フレーム指定、マルチ参照（**最大 20 件**：画像 10・動画 5・音声 5）、動画編集に対応します（画面比率 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16）。Freebeat なら、8 秒の 720p クリップが約 2 分で仕上がります。
 
 姉妹リスト：[Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
@@ -45,7 +45,7 @@ ByteDance の Seedance 2.5 Flash（Seedance 2.5 の高速・低コスト版）�
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-cymbal-water-flash&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-cymbal-water-flash.jpg" width="260" alt="Slow-motion wet brass cymbal splash frozen by direct flash" title="Slow-motion wet brass cymbal splash frozen by direct flash"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video/examples) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-cymbal-water-flash&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-cymbal-water-flash&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -61,7 +61,7 @@ Extreme close-up at night: a drumstick strikes a brass cymbal covered in a thin 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fb-dance.jpg" width="260" alt="Street dancer locks onto every beat on a golden-hour court" title="Street dancer locks onto every beat on a golden-hour court"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -77,7 +77,7 @@ Full-body shot of a male street dancer in a cream varsity jacket, baggy olive ca
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-music-performance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fb-music-performance.jpg" width="260" alt="Studio vocalist sings one heartfelt line in 21:9" title="Studio vocalist sings one heartfelt line in 21:9"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -161,7 +161,7 @@ Character B (@ imagine 2) combat system and visual vibe refer to @ imagine 7 (on
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-white-horse-water&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-white-horse-water.jpg" width="260" alt="White horse galloping through black water under hard flash" title="White horse galloping through black water under hard flash"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video/examples) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-white-horse-water&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-white-horse-water&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -177,7 +177,7 @@ Night. A white horse gallops straight toward the camera through ankle-deep black
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-red-car-rain&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/poyo-red-car-rain.jpg" width="260" alt="Red sports car carving a winding mountain road in rain" title="Red sports car carving a winding mountain road in rain"></a>
 
-[@PoyoAPI](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts#07-red-car-mountain-rain) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-red-car-rain&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+PoyoAPI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-red-car-rain&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -196,7 +196,7 @@ Tracking shot alongside a red sports car carving through a winding mountain road
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-liftoff&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-balloon-liftoff.jpg" width="260" alt="Hot-air balloon liftoff past rock chimneys at sunrise" title="Hot-air balloon liftoff past rock chimneys at sunrise"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-liftoff&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-liftoff&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -212,7 +212,7 @@ The envelope fills and swings upright as the burner fires in long bursts, and th
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-wide&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-lighthouse-storm-wide.jpg" width="260" alt="Lighthouse keeper climbs spiral stair in a storm" title="Lighthouse keeper climbs spiral stair in a storm"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -228,7 +228,7 @@ Night, a storm on a rocky headland. A lighthouse keeper in a yellow oilskin clim
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-harbor-letter-30s&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/poyo-harbor-letter-30s.jpg" width="260" alt="30-second single-take harbor letter in a yellow raincoat" title="30-second single-take harbor letter in a yellow raincoat"></a>
 
-[@PoyoAPI](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts#06-harbor-letter-30s) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-harbor-letter-30s&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+PoyoAPI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-harbor-letter-30s&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -244,7 +244,7 @@ One continuous 30-second story of the same young woman in a yellow raincoat deli
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-doorframe-wide&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-corridor-doorframe-wide.jpg" width="260" alt="Locked-off wide shot leaning in a sunlit hotel doorframe" title="Locked-off wide shot leaning in a sunlit hotel doorframe"></a>
 
-[@SirayAI](https://dev.to/sirayb96080876b90914/seedance-25-flash-ref2v-spicy-one-look-three-clips-2h9h) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-doorframe-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-doorframe-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -260,7 +260,7 @@ Static wide shot from the far end of the corridor: the same woman leans against 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-window-pushin&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-corridor-window-pushin.jpg" width="260" alt="Multi-reference slow push-in at a dusk hotel corridor window" title="Multi-reference slow push-in at a dusk hotel corridor window"></a>
 
-[@SirayAI](https://dev.to/sirayb96080876b90914/seedance-25-flash-ref2v-spicy-one-look-three-clips-2h9h) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-window-pushin&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-window-pushin&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -276,7 +276,7 @@ The woman from the portrait reference stands at the tall window at dusk in the c
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-foggy-pine-drone&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-foggy-pine-drone.jpg" width="260" alt="Foggy pine forest sunrise drone reveal over a river" title="Foggy pine forest sunrise drone reveal over a river"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-foggy-pine-drone&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-foggy-pine-drone&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -292,7 +292,7 @@ A slow cinematic drone push-in over a foggy pine forest at sunrise. The camera s
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-seaside-bakery-shots&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-seaside-bakery-shots.jpg" width="260" alt="Three-shot seaside bakery sequence at dawn with sound" title="Three-shot seaside bakery sequence at dawn with sound"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-seaside-bakery-shots&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-seaside-bakery-shots&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -315,7 +315,7 @@ Keep the same woman, apron and bakery in every shot. Sound: seagulls outside, th
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-canal-barge-portrait&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/chargen-canal-barge-portrait.jpg" width="260" alt="Painted portrait animated on a misty canal barge" title="Painted portrait animated on a misty canal barge"></a>
 
-[@CharGen](https://char-gen.com/models/video/seedance-2-5-flash/prompt-guide) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-canal-barge-portrait&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+CharGen · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-canal-barge-portrait&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -331,7 +331,7 @@ She shifts her weight on the barge pole and turns her head to look down the cana
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-stone-giant-town&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/chargen-stone-giant-town.jpg" width="260" alt="Toll town built along the ribs of a fallen stone giant" title="Toll town built along the ribs of a fallen stone giant"></a>
 
-[@CharGen](https://char-gen.com/models/video/seedance-2-5-flash/prompt-guide) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-stone-giant-town&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+CharGen · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=chargen-stone-giant-town&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -347,7 +347,7 @@ Wide establishing shot of a toll town built along the back of a fallen stone gia
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-alley-sneaker-sprint&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-alley-sneaker-sprint.jpg" width="260" alt="Runner sprints through lantern-lit alley in reference sneakers" title="Runner sprints through lantern-lit alley in reference sneakers"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/reference-to-video/examples) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-alley-sneaker-sprint&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-alley-sneaker-sprint&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -363,7 +363,7 @@ Wide establishing shot of a toll town built along the back of a fallen stone gia
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-anime&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fb-anime.jpg" width="260" alt="Hand-drawn anime girl coasts downhill overlooking a harbor" title="Hand-drawn anime girl coasts downhill overlooking a harbor"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-anime&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-anime&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -382,7 +382,7 @@ Hand-drawn 2D Japanese anime scene with cel-shaded watercolor backgrounds at a s
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-earbuds-motion-reveal&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-earbuds-motion-reveal.jpg" width="260" alt="Earbuds case reveal driven by a hand-motion reference video" title="Earbuds case reveal driven by a hand-motion reference video"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-earbuds-motion-reveal&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-earbuds-motion-reveal&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -398,7 +398,7 @@ Follow the hand movements and camera angle of @Video1 at the same pace, leaving 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-four-bottles-shelf&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-four-bottles-shelf.jpg" width="260" alt="Four steel bottle colorways placed on an oak shelf" title="Four steel bottle colorways placed on an oak shelf"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-four-bottles-shelf&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-four-bottles-shelf&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -414,7 +414,7 @@ A hand places the bottle from @Image1 on the left end of the oak shelf from @Ima
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hot-sauce-turntable&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-hot-sauce-turntable.jpg" width="260" alt="Smoked habanero bottle full revolution on slate" title="Smoked habanero bottle full revolution on slate"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hot-sauce-turntable&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hot-sauce-turntable&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -430,7 +430,7 @@ A hand places the bottle from @Image1 on the left end of the oak shelf from @Ima
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-mechanical-keyboard-spot&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-mechanical-keyboard-spot.jpg" width="260" alt="15-second wireless mechanical keyboard spot cut on timestamps" title="15-second wireless mechanical keyboard spot cut on timestamps"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-mechanical-keyboard-spot&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-mechanical-keyboard-spot&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -446,7 +446,7 @@ A 15-second product spot for a compact wireless mechanical keyboard with a brush
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-jacket&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-rainy-pavement-jacket.jpg" width="260" alt="Packable cobalt rain jacket shaken open in a downpour" title="Packable cobalt rain jacket shaken open in a downpour"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -462,7 +462,7 @@ A vertical phone video on a city pavement as a sudden downpour starts. A woman i
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-sneaker-paint-swirl&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-sneaker-paint-swirl.jpg" width="260" alt="Sneaker levitates through yellow paint ribbons in slow motion" title="Sneaker levitates through yellow paint ribbons in slow motion"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/image-to-video/examples) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-sneaker-paint-swirl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-sneaker-paint-swirl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -478,7 +478,7 @@ The sneaker lifts off the plinth and rotates a full turn in the air while ribbon
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-taco-truck-pour&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-taco-truck-pour.jpg" width="260" alt="Hot sauce bottle pour at a night taco truck" title="Hot sauce bottle pour at a night taco truck"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-taco-truck-pour&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-taco-truck-pour&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -494,7 +494,7 @@ A taco truck serving window on a busy street at night, strings of bare bulbs ove
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-product-ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fb-product-ad.jpg" width="260" alt="Macro espresso pull into a double-walled glass cup" title="Macro espresso pull into a double-walled glass cup"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -510,7 +510,7 @@ Commercial studio macro shot on a minimalist brushed-slate plinth under warm ove
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-salt-flat-mug&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-salt-flat-mug.jpg" width="260" alt="Reference mug placed on a wooden stool across a salt flat" title="Reference mug placed on a wooden stool across a salt flat"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-salt-flat-mug&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-salt-flat-mug&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -526,7 +526,7 @@ Use image 1 as the location and image 2 as the product. A slow dolly shot across
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-steaming-mug-orbit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-steaming-mug-orbit.jpg" width="260" alt="Steaming ceramic mug animated with slow morning orbit" title="Steaming ceramic mug animated with slow morning orbit"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-steaming-mug-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-steaming-mug-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -545,7 +545,7 @@ Animate this product photo. Steam begins to rise slowly from the mug and curls u
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-ferry-deck-jacket&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-ferry-deck-jacket.jpg" width="260" alt="Ferry deck jacket demo with spoken Glaswegian line" title="Ferry deck jacket demo with spoken Glaswegian line"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-ferry-deck-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-ferry-deck-jacket&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -561,7 +561,7 @@ A vertical phone video on the open deck of a ferry crossing grey, choppy water. 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hotel-suitcase-selfie&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-hotel-suitcase-selfie.jpg" width="260" alt="Carry-on suitcase packed on camera with spoken dialogue" title="Carry-on suitcase packed on camera with spoken dialogue"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hotel-suitcase-selfie&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-hotel-suitcase-selfie&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -577,7 +577,7 @@ A vertical selfie-style phone video in a bright hotel room with white bedding an
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dialogue&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fb-dialogue.jpg" width="260" alt="Two travelers talk in a sunlit coastal train compartment" title="Two travelers talk in a sunlit coastal train compartment"></a>
 
-[@freebeat](https://freebeat.ai/seedance-2-5-flash-ai-video-generator) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dialogue&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+freebeat · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fb-dialogue&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -596,7 +596,7 @@ Inside a sunlit wooden train compartment gliding past coastal cliffs, two travel
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-campsite-lantern-dusk&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-campsite-lantern-dusk.jpg" width="260" alt="Dusk-to-night campsite lantern transition between two frames" title="Dusk-to-night campsite lantern transition between two frames"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-campsite-lantern-dusk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-campsite-lantern-dusk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -612,7 +612,7 @@ Dusk deepens into night over the campsite while a locked-off camera holds at bou
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-escooter-street-extend&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-escooter-street-extend.jpg" width="260" alt="Electric scooter street ride extended past its last frame" title="Electric scooter street ride extended past its last frame"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-escooter-street-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-escooter-street-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -628,7 +628,7 @@ Continue @Video1 directly from its final frame, keeping the same woman and scoot
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-linen-duvet-billow&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-linen-duvet-billow.jpg" width="260" alt="Sage linen duvet shaken out in slow billow from start frame" title="Sage linen duvet shaken out in slow billow from start frame"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-linen-duvet-billow&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-linen-duvet-billow&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -644,7 +644,7 @@ The hands flick the duvet cover outward, and the sage linen billows up before dr
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rooftop-tent-open&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-rooftop-tent-open.jpg" width="260" alt="Rooftop tent unfolding between first and last frames" title="Rooftop tent unfolding between first and last frames"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rooftop-tent-open&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rooftop-tent-open&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -660,7 +660,7 @@ The black latches release, and the charcoal shell lifts smoothly on its gas stru
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-ceramicist-hands&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/poyo-ceramicist-hands.jpg" width="260" alt="Slow push-in on ceramicist hands shaping wet clay" title="Slow push-in on ceramicist hands shaping wet clay"></a>
 
-[@PoyoAPI](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts#21-ceramicist-push-in) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-ceramicist-hands&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+PoyoAPI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-ceramicist-hands&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -676,7 +676,7 @@ Close-up of a ceramicist's hands shaping wet clay on a spinning pottery wheel. W
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-pottery-wheel-bowl&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-pottery-wheel-bowl.jpg" width="260" alt="Pottery studio clay bowl shaped on a spinning wheel at 480p" title="Pottery studio clay bowl shaped on a spinning wheel at 480p"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-pottery-wheel-bowl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-pottery-wheel-bowl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1000,7 +1000,7 @@ PHOTOREAL CINEMATIC ACTION。総尺15秒、アスペクト比1:1。夜の大都�
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-extend&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-balloon-valley-extend.jpg" width="260" alt="Hot-air balloon climb extended into a wide valley reveal" title="Hot-air balloon climb extended into a wide valley reveal"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1016,7 +1016,7 @@ Continue @Video1 from its final moment. The balloon keeps climbing above the roc
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-orbit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-balloon-valley-orbit.jpg" width="260" alt="Camera orbits hot-air balloon basket over rock valley" title="Camera orbits hot-air balloon basket over rock valley"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-valley-orbit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1032,7 +1032,7 @@ High above the valley of rock chimneys, the balloon drifts slowly to the right o
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-jacket-colorway-edit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-jacket-colorway-edit.jpg" width="260" alt="Rain jacket colorway edited from cobalt to mustard yellow" title="Rain jacket colorway edited from cobalt to mustard yellow"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-jacket-colorway-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-jacket-colorway-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1048,7 +1048,7 @@ In @Video1, change the jacket and its pouch to the mustard yellow colourway show
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-timelapse&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-lighthouse-storm-timelapse.jpg" width="260" alt="Coastal lighthouse afternoon-to-storm time-lapse" title="Coastal lighthouse afternoon-to-storm time-lapse"></a>
 
-[@fal](https://fal.ai/models/bytedance/seedance-2.5/flash/image-to-video/examples) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-timelapse&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-timelapse&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1064,7 +1064,7 @@ A time-lapse: the calm afternoon darkens, clouds race in, the sea rises and the 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-vertical&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-lighthouse-storm-vertical.jpg" width="260" alt="Vertical lighthouse stairwell climb in a storm" title="Vertical lighthouse stairwell climb in a storm"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-vertical&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-vertical&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1080,7 +1080,7 @@ Night, a storm on a rocky headland, framed for a vertical screen. The iron spira
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-patio-chair-dusk-edit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-patio-chair-dusk-edit.jpg" width="260" alt="Midday patio chair video relit to early dusk with string lights" title="Midday patio chair video relit to early dusk with string lights"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-patio-chair-dusk-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-patio-chair-dusk-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1096,7 +1096,7 @@ Change the time of day in @Video1 to early dusk, with a deep blue sky and warm s
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-motion-ref&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/fal-rainy-pavement-motion-ref.jpg" width="260" alt="Rainy pavement jacket demo rebuilt from motion reference" title="Rainy pavement jacket demo rebuilt from motion reference"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-motion-ref&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rainy-pavement-motion-ref&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1112,7 +1112,7 @@ Follow the camera path and pacing of @Video1 beat for beat on the same rainy cit
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-tracking-walk&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="previews/siray-corridor-tracking-walk.jpg" width="260" alt="Backward tracking shot of burgundy coat walk down corridor" title="Backward tracking shot of burgundy coat walk down corridor"></a>
 
-[@SirayAI](https://dev.to/sirayb96080876b90914/seedance-25-flash-ref2v-spicy-one-look-three-clips-2h9h) · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-tracking-walk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Freebeat で試す →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-tracking-walk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>プロンプト</summary>
@@ -1137,6 +1137,6 @@ Claude Code や Codex でプロンプトを活用できます。 [SKILL.md](SKIL
 
 ## クレジット
 
-プロンプトとプレビューは各項目に記載したクリエイターのものです。投稿を見つけるきっかけとなった公開ギャラリーとリストに感謝します。 [fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · [aivs.tv](https://aivs.tv/models/seedance-2.5-flash/) · [Evolink](https://github.com/Evolink-AI/awesome-seedance-2.5-flash-prompts) · [Siray AI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · [CharGen](https://char-gen.com/models/video/seedance-2-5-flash/prompt-guide) · [PoYo](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts)
+プロンプトとプレビューは各項目に記載したクリエイターのものです。投稿を見つけるきっかけとなった公開ギャラリーとリストに感謝します。 fal · aivs.tv · Evolink · Siray AI · CharGen · PoYo
 
 [MIT](LICENSE)

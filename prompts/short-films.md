@@ -7,7 +7,7 @@
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-liftoff&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-balloon-liftoff.jpg" width="260" alt="Hot-air balloon liftoff past rock chimneys at sunrise" title="Hot-air balloon liftoff past rock chimneys at sunrise"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-liftoff&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-balloon-liftoff&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ The envelope fills and swings upright as the burner fires in long bursts, and th
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-wide&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-lighthouse-storm-wide.jpg" width="260" alt="Lighthouse keeper climbs spiral stair in a storm" title="Lighthouse keeper climbs spiral stair in a storm"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-lighthouse-storm-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ Night, a storm on a rocky headland. A lighthouse keeper in a yellow oilskin clim
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-harbor-letter-30s&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/poyo-harbor-letter-30s.jpg" width="260" alt="30-second single-take harbor letter in a yellow raincoat" title="30-second single-take harbor letter in a yellow raincoat"></a>
 
-[@PoyoAPI](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts#06-harbor-letter-30s) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-harbor-letter-30s&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+PoyoAPI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-harbor-letter-30s&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ One continuous 30-second story of the same young woman in a yellow raincoat deli
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-doorframe-wide&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-corridor-doorframe-wide.jpg" width="260" alt="Locked-off wide shot leaning in a sunlit hotel doorframe" title="Locked-off wide shot leaning in a sunlit hotel doorframe"></a>
 
-[@SirayAI](https://dev.to/sirayb96080876b90914/seedance-25-flash-ref2v-spicy-one-look-three-clips-2h9h) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-doorframe-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-doorframe-wide&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Static wide shot from the far end of the corridor: the same woman leans against 
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-window-pushin&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-corridor-window-pushin.jpg" width="260" alt="Multi-reference slow push-in at a dusk hotel corridor window" title="Multi-reference slow push-in at a dusk hotel corridor window"></a>
 
-[@SirayAI](https://dev.to/sirayb96080876b90914/seedance-25-flash-ref2v-spicy-one-look-three-clips-2h9h) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-window-pushin&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-corridor-window-pushin&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -87,7 +87,7 @@ The woman from the portrait reference stands at the tall window at dusk in the c
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-foggy-pine-drone&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-foggy-pine-drone.jpg" width="260" alt="Foggy pine forest sunrise drone reveal over a river" title="Foggy pine forest sunrise drone reveal over a river"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-foggy-pine-drone&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-foggy-pine-drone&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -103,7 +103,7 @@ A slow cinematic drone push-in over a foggy pine forest at sunrise. The camera s
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-seaside-bakery-shots&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-seaside-bakery-shots.jpg" width="260" alt="Three-shot seaside bakery sequence at dawn with sound" title="Three-shot seaside bakery sequence at dawn with sound"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-seaside-bakery-shots&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-seaside-bakery-shots&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>

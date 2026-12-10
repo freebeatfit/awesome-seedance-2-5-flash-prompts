@@ -7,7 +7,7 @@
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-campsite-lantern-dusk&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-campsite-lantern-dusk.jpg" width="260" alt="Dusk-to-night campsite lantern transition between two frames" title="Dusk-to-night campsite lantern transition between two frames"></a>
 
-[@fal](https://fal.ai/learn/tools/how-to-use-seedance-2-5-flash) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-campsite-lantern-dusk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-campsite-lantern-dusk&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ Dusk deepens into night over the campsite while a locked-off camera holds at bou
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-escooter-street-extend&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-escooter-street-extend.jpg" width="260" alt="Electric scooter street ride extended past its last frame" title="Electric scooter street ride extended past its last frame"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-escooter-street-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-escooter-street-extend&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ Continue @Video1 directly from its final frame, keeping the same woman and scoot
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-linen-duvet-billow&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-linen-duvet-billow.jpg" width="260" alt="Sage linen duvet shaken out in slow billow from start frame" title="Sage linen duvet shaken out in slow billow from start frame"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-linen-duvet-billow&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-linen-duvet-billow&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ The hands flick the duvet cover outward, and the sage linen billows up before dr
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rooftop-tent-open&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/fal-rooftop-tent-open.jpg" width="260" alt="Rooftop tent unfolding between first and last frames" title="Rooftop tent unfolding between first and last frames"></a>
 
-[@fal](https://fal.ai/learn/devs/seedance-2-5-flash-vs-seedance-2-5) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rooftop-tent-open&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+fal · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=fal-rooftop-tent-open&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ The black latches release, and the charcoal shell lifts smoothly on its gas stru
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-ceramicist-hands&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/poyo-ceramicist-hands.jpg" width="260" alt="Slow push-in on ceramicist hands shaping wet clay" title="Slow push-in on ceramicist hands shaping wet clay"></a>
 
-[@PoyoAPI](https://github.com/PoyoAPI/awesome-seedance-2.5-flash-api-prompts#21-ceramicist-push-in) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-ceramicist-hands&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+PoyoAPI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=poyo-ceramicist-hands&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
@@ -87,7 +87,7 @@ Close-up of a ceramicist's hands shaping wet clay on a spinning pottery wheel. W
 
 <a href="https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-pottery-wheel-bowl&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance25flash"><img src="../previews/siray-pottery-wheel-bowl.jpg" width="260" alt="Pottery studio clay bowl shaped on a spinning wheel at 480p" title="Pottery studio clay bowl shaped on a spinning wheel at 480p"></a>
 
-[@SirayAI](https://blog.siray.ai/seedance-2-5-flash-spicy-api-pricing-prompts/) · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-pottery-wheel-bowl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
+SirayAI · **[Try on Freebeat →](https://freebeat.ai/seedance-2-5-flash-ai-video-generator?prompt_id=siray-pottery-wheel-bowl&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance25flash)**
 
 <details>
 <summary>Prompt</summary>
