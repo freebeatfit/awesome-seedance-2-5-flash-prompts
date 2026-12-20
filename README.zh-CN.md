@@ -12,7 +12,7 @@
 
 字节跳动的 Seedance 2.5 Flash（Seedance 2.5 系列中更快、更省成本的版本）支持生成**4–30 秒、480p 与 720p 分辨率视频**并自带**原生声音**，覆盖文生视频、图生视频、首尾帧、多参考（**最多 20 份参考素材**：10 张图片、5 段视频、5 段音频）与视频编辑，支持 21:9、16:9、4:3、1:1、3:4 与 9:16 画面比例。在 Freebeat 上，一条 8 秒 720p 视频大约 2 分钟即可生成。
 
-姐妹仓库：[Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+姐妹仓库：[Awesome Seedance 2.6 Prompts](https://github.com/freebeatfit/awesome-seedance-2-6-prompts) · [Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
 ## 复制提示词，还是一键打开 Freebeat
 

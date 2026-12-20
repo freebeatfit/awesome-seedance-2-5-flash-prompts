@@ -15,6 +15,7 @@ PAGE_URL = "https://freebeat.ai/seedance-2-5-flash-ai-video-generator"
 REPO = "https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts"
 SISTER_SEEDANCE = "https://github.com/freebeatfit/awesome-seedance-2-prompts"
 SISTER_HAPPYWAN = "https://github.com/freebeatfit/awesome-happywan-prompts"
+SEEDANCE26_REPO = "https://github.com/freebeatfit/awesome-seedance-2-6-prompts"
 README_LIMIT = 512_000
 X_HOSTS = frozenset({"x.com", "twitter.com", "www.x.com", "www.twitter.com"})
 PUBLIC_LISTS = ("fal", "aivs.tv", "Evolink", "Siray AI", "CharGen", "PoYo")
@@ -55,7 +56,7 @@ LABELS = {
         "text-to-video, image-to-video, first/last frame, multi-reference (**up to 20 references**: "
         "10 images, 5 videos, and 5 audio clips), and video edit in 21:9, 16:9, 4:3, 1:1, 3:4, and 9:16. "
         "On Freebeat an 8-second 720p clip is ready in about 2 minutes.",
-        f"Sister lists: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"Sister lists: [Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copy a prompt vs. one click on Freebeat",
         ("Copy a prompt", "Open it in Freebeat"),
@@ -84,7 +85,7 @@ LABELS = {
         "imagem para vídeo, primeiro/último quadro, múltiplas referências (**até 20 referências**: "
         "10 imagens, 5 vídeos e 5 áudios) e edição de vídeo em 21:9, 16:9, 4:3, 1:1, 3:4 e 9:16. "
         "No Freebeat, um clipe de 8 segundos em 720p fica pronto em cerca de 2 minutos.",
-        f"Listas irmãs: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"Listas irmãs: [Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copiar um prompt ou abrir com um clique no Freebeat",
         ("Copie um prompt", "Abra no Freebeat"),
@@ -113,7 +114,7 @@ LABELS = {
         "imagen a vídeo, primer/último fotograma, múltiples referencias (**hasta 20 referencias**: "
         "10 imágenes, 5 vídeos y 5 audios) y edición de vídeo en 21:9, 16:9, 4:3, 1:1, 3:4 y 9:16. "
         "En Freebeat, un clip de 8 segundos en 720p está listo en unos 2 minutos.",
-        f"Listas hermanas: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"Listas hermanas: [Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copiar un prompt o abrirlo en Freebeat con un clic",
         ("Copia un prompt", "Ábrelo en Freebeat"),
@@ -142,7 +143,7 @@ LABELS = {
         "テキストから動画、画像から動画、先頭・末尾フレーム指定、マルチ参照（**最大 20 件**："
         "画像 10・動画 5・音声 5）、動画編集に対応します（画面比率 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16）。"
         "Freebeat なら、8 秒の 720p クリップが約 2 分で仕上がります。",
-        f"姉妹リスト：[Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"姉妹リスト：[Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "プロンプトをコピーするか、Freebeat でワンクリック",
         ("プロンプトをコピー", "Freebeat で開く"),
@@ -171,7 +172,7 @@ LABELS = {
         "텍스트-투-비디오, 이미지-투-비디오, 시작/끝 프레임, 멀티 참조(**최대 20개**: "
         "이미지 10, 영상 5, 오디오 5), 영상 편집과 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 비율을 지원합니다. "
         "Freebeat에서는 8초짜리 720p 클립이 약 2분 만에 완성됩니다.",
-        f"자매 목록: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"자매 목록: [Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "프롬프트 복사 또는 Freebeat에서 원클릭",
         ("프롬프트 복사", "Freebeat에서 열기"),
@@ -200,7 +201,7 @@ LABELS = {
         "Bild-zu-Video, Start-/Endframe, Multi-Referenz (**bis zu 20 Referenzen**: "
         "10 Bilder, 5 Videos und 5 Audios) und Videobearbeitung in 21:9, 16:9, 4:3, 1:1, 3:4 und 9:16. "
         "In Freebeat ist ein 8-Sekunden-Clip in 720p in etwa 2 Minuten fertig.",
-        f"Schwesterlisten: [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"Schwesterlisten: [Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Prompt kopieren oder mit einem Klick in Freebeat öffnen",
         ("Prompt kopieren", "In Freebeat öffnen"),
@@ -229,7 +230,7 @@ LABELS = {
         "image-vers-vidéo, image de début/fin, multi-référence (**jusqu’à 20 références** : "
         "10 images, 5 vidéos et 5 audios) et édition vidéo aux formats 21:9, 16:9, 4:3, 1:1, 3:4 et 9:16. "
         "Sur Freebeat, un clip 720p de 8 secondes est prêt en environ 2 minutes.",
-        f"Listes sœurs : [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"Listes sœurs : [Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "Copier un prompt ou l’ouvrir en un clic dans Freebeat",
         ("Copiez un prompt", "Ouvrez-le dans Freebeat"),
@@ -258,7 +259,7 @@ LABELS = {
         "多参考（**最多 20 份参考素材**：10 张图片、5 段视频、5 段音频）与视频编辑，"
         "支持 21:9、16:9、4:3、1:1、3:4 与 9:16 画面比例。"
         "在 Freebeat 上，一条 8 秒 720p 视频大约 2 分钟即可生成。",
-        f"姐妹仓库：[Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
+        f"姐妹仓库：[Awesome Seedance 2.6 Prompts]({SEEDANCE26_REPO}) · [Awesome Seedance 2.0 / 2.5 Prompts]({SISTER_SEEDANCE}) · "
         f"[Awesome HappyWan Prompts]({SISTER_HAPPYWAN})",
         "复制提示词，还是一键打开 Freebeat",
         ("复制提示词", "在 Freebeat 打开"),

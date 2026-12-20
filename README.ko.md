@@ -12,7 +12,7 @@
 
 ByteDance의 Seedance 2.5 Flash(더 빠르고 저렴한 Seedance 2.5 모델)는 **4~30초 분량의 480p 및 720p 영상**을 **네이티브 사운드**와 함께 생성하며, 텍스트-투-비디오, 이미지-투-비디오, 시작/끝 프레임, 멀티 참조(**최대 20개**: 이미지 10, 영상 5, 오디오 5), 영상 편집과 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 비율을 지원합니다. Freebeat에서는 8초짜리 720p 클립이 약 2분 만에 완성됩니다.
 
-자매 목록: [Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+자매 목록: [Awesome Seedance 2.6 Prompts](https://github.com/freebeatfit/awesome-seedance-2-6-prompts) · [Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
 ## 프롬프트 복사 또는 Freebeat에서 원클릭
 

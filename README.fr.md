@@ -12,7 +12,7 @@
 
 Seedance 2.5 Flash de ByteDance (la version plus rapide et plus économique de Seedance 2.5) génère des **vidéos 480p et 720p de 4 à 30 secondes** avec **son natif**, en texte-vers-vidéo, image-vers-vidéo, image de début/fin, multi-référence (**jusqu’à 20 références** : 10 images, 5 vidéos et 5 audios) et édition vidéo aux formats 21:9, 16:9, 4:3, 1:1, 3:4 et 9:16. Sur Freebeat, un clip 720p de 8 secondes est prêt en environ 2 minutes.
 
-Listes sœurs : [Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+Listes sœurs : [Awesome Seedance 2.6 Prompts](https://github.com/freebeatfit/awesome-seedance-2-6-prompts) · [Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatfit/awesome-seedance-2-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
 ## Copier un prompt ou l’ouvrir en un clic dans Freebeat
 
