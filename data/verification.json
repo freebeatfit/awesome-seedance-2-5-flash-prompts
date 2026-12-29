@@ -2109,5 +2109,22 @@
     "language": "en",
     "prompt": "Cinematic painterly anime-style martial arts fight, 45 seconds continuous action.\n\nAn elderly Chinese master with a long flowing white braided beard and hair, dark green hat, and traditional dark green robes with white cuffs battles a young woman with long black hair wearing a bright orange martial arts tunic and dark pants. They fight intensely in a dark, misty arena with a wet reflective stone floor and green fog.\n\n0–15 sec: Fast opening exchanges — rapid punches, palm strikes, blocks, and close-range counters. Sparks and orange energy flashes on every impact. Dynamic close-ups of faces and colliding hands, mixed with medium shots.\n\n15–30 sec: Mid-fight escalation — spinning kicks, grabs, throws, and counters. The master’s white braid whips dramatically. Bright energy trails, sparks, and swirling mist. Camera follows the action with wider angles and impact shots.\n\n30–45 sec: Climax — powerful final strikes and energy explosions, then both fighters separate and stand in ready stances facing each other across the misty arena. Intense close-ups of determined expressions, then a wide shot of the standoff. High-contrast cinematic lighting, fluid high-motion painterly animation, dark teal-green atmosphere, no text.",
     "likes": 275
+  },
+  "2137110809335538133": {
+    "status": "found",
+    "creator": "0xDripz",
+    "text": "#ElevenCreativeCPP #mcp\n\nShe crashed on \"Mars.\" Then someone offered her mint tea. 🚀🍵\n\nI made this entire sci-fi short inside ONE Claude chat, using the @ElevenCreative MCP. Never opened the app.\n\nHow it worked 👇\n\n💬 The idea\nAn astronaut crash-lands in red dunes, is sure she's on Mars, crawls up a dune with her oxygen running out... and finds a camel caravan in the Sahara.\n\n🔌 The MCP workflow\nClaude talked to ElevenCreative directly from the chat:\n→ generate_video: set up the shot and checked the price first\n→ account_get_usage: checked my credits\n→ run_flow_nodes: the first try got blocked by moderation (0 credits spent)\n→ update_node: Claude rewrote the prompt right there in the flow\n→ run_flow_nodes: second try went through\n\n🎬 The settings\n→ Seedance 2.6 Flash\n→ 16:9 | 15s | 720p\n→ Native audio ON\n→ Text prompt only\n→ 18,462 credits\n\nThe best part: when something failed, I didn't start over. Claude fixed it inside the same flow and ran it again.\n\nWhere should she \"land\" next? 👇",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2137110788456517632/img/1VdvSEAHn012u-Ps.jpg",
+        "url": "https://video.twimg.com/amplify_video/2137110788456517632/vid/avc1/1280x720/JXQSNjcyCTUI1L9n.mp4?tag=29",
+        "duration": 20.096,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 367
   }
 }
