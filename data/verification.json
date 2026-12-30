@@ -2126,5 +2126,22 @@
     "language": "en",
     "prompt": "",
     "likes": 367
+  },
+  "2137470861812940858": {
+    "status": "found",
+    "creator": "0xDripz",
+    "text": "#ElevenCreativeCPP #mcp\n\nAn old man gave away his last umbrella. Years later, it found its way back into the rain. ☔\n\nI made this short inside ONE Claude chat, using the @ElevenCreative MCP.\n\nHow it worked 👇\n\n💬 The story\nA London umbrella seller gives his last umbrella to a soaked young woman, with a note inside: \"Good luck.\" Years later, she passes it on.\n\n🧠 The smart part\nBefore generating anything, Claude compared 8 options through the MCP:\n→ Seedance 2.5 vs 2.6 vs 2.6 Flash\n→ 15s vs 30s\n→ 720p vs 1080p\nPrice checks were free, so it picked the best value before spending a single credit.\n\n🎬 The final settings\n→ Seedance 2.6 Flash\n→ 16:9 | 15s | 720p\n→ Native audio ON (rain, buses, piano)\n→ Text prompt only\n→ 9,231 credits, one generation, zero retries\n\n🔧 MCP tools used\nget_model_schema → get_model_guide → account_get_usage → generate_video (price checks) → generate_video → account_get_usage\n\nKindness is the only thing that grows when you give it away. Pass it on.",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2137470839125872640/img/kkuU3jh-p_HtUL_B.jpg",
+        "url": "https://video.twimg.com/amplify_video/2137470839125872640/vid/avc1/1280x720/YeyZM3RH4h2ylHMd.mp4?tag=29",
+        "duration": 20.096,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 194
   }
 }
